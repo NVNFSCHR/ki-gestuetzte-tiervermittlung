@@ -1,0 +1,9 @@
+# Basis wie im Kurs (requirements.txt aus VL 1), zusätzlich: datasets für ImageNet-100
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy>=1.26,<3
+pandas>=2.2,<3
+matplotlib>=3.8,<4
+torch>=2.2,<3
+torchvision>=0.15,<1
+scikit-learn>=1.4,<2
+datasets>=2.19,<5
