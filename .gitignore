@@ -1,4 +1,5 @@
 data/
+teildatensatz/
 checkpoints/
 *.pt
 *.pth
